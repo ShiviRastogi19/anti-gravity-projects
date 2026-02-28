@@ -1,0 +1,11 @@
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\adapter\out\llm\OpenAiClientAdapter.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\application\port\in\AnalyzeCodeUseCase.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\adapter\in\web\GlobalExceptionHandler.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\application\port\out\LlmProviderPort.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\application\service\CodeReviewService.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\config\WebClientConfig.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\domain\ReviewResponse.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\adapter\in\web\CodeReviewController.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\config\AiProperties.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\AiCommitAssistantApplication.java
+C:\Users\Shivani\learnings\antiGravitySamples\anti-gravity-projects\ai-commit-assistant\src\main\java\com\example\aicommit\domain\ReviewRequest.java
